@@ -1,0 +1,9 @@
+# 비밀 — 저장소에 넣지 않는다
+.env
+.env.*
+!.env.example
+
+# 실행 부산물
+__pycache__/
+*.pyc
+.claude/settings.local.json
